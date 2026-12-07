@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T15:00:12.753030+00:00",
+  "generated_at": "2026-12-07T16:00:13.277032+00:00",
   "positions": {
     "LLY": {
       "entry_date": "2026-11-02",
@@ -100,29 +100,7 @@
     "RDDT": 683,
     "PLTR": 698
   },
-  "pending_orders": {
-    "NFLX": {
-      "ticker": "NFLX",
-      "action": "BUY",
-      "confidence": 96,
-      "price": 58.125,
-      "order_type": "LMT",
-      "shares": 20,
-      "position_dollars": 1162.5,
-      "stop_loss_price": 53.48,
-      "price_target": 71.45,
-      "price_target_pct": 0.22920000000000001,
-      "max_holding_days": 32,
-      "exit_notes": "Take profit at $71.45 (+23%); trailing stop 10% below HWM; hard stop $53.48; re-evaluate after 32d if neither hit",
-      "trailing_stop_pct": 0.1,
-      "entry_date": "2026-12-07",
-      "queued_at": "2026-12-07T06:31:17.551103",
-      "auto_execute_at": null,
-      "status": "pending",
-      "paper_mode": false,
-      "retry_count": 0
-    }
-  },
+  "pending_orders": {},
   "signals": {
     "META": {
       "action": "BUY",
@@ -607,23 +585,58 @@
   },
   "unmanaged_positions": [],
   "radar": {
-    "generated_at": "2026-12-07T06:27:42.634494",
+    "generated_at": "2026-12-07T07:28:02.903582",
     "fear_greed": {
-      "value": 37.8,
+      "value": 34,
       "label": "fear",
       "multiplier": 1.1
     },
     "by_ticker": {
-      "AG": {
-        "ticker": "AG",
-        "radar_score": 68.75,
+      "BYND": {
+        "ticker": "BYND",
+        "radar_score": 77.0,
         "stage": "hype_expansion",
-        "z_score": 0.11,
+        "z_score": 0.95,
         "active_signals": [
-          "\ud83d\udce3 Reddit (rank 378\u21929, +3400% mentions)"
+          "\ud83d\udce3 Reddit (rank 317\u219241, +900% mentions)",
+          "\ud83d\udd0d Google Trends (+173% vs 30d baseline)"
         ],
         "components": {
           "reddit_velocity": 100,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 100,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      "BE": {
+        "ticker": "BE",
+        "radar_score": 68.85,
+        "stage": "hype_expansion",
+        "z_score": 1.85,
+        "active_signals": [
+          "\ud83d\udce3 Reddit (rank 388\u219271, +500% mentions)"
+        ],
+        "components": {
+          "reddit_velocity": 100,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 50.57,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      "TS": {
+        "ticker": "TS",
+        "radar_score": 68.75,
+        "stage": "hype_expansion",
+        "z_score": 0.4,
+        "active_signals": [
+          "\ud83d\udce3 Reddit (rank 297\u219297, +200% mentions)"
+        ],
+        "components": {
+          "reddit_velocity": 100.0,
           "stocktwits_sentiment": 50.0,
           "google_trend_accel": 50.0,
           "relative_volume": 50.0,
@@ -635,9 +648,9 @@
         "ticker": "LAES",
         "radar_score": 68.75,
         "stage": "hype_expansion",
-        "z_score": 1.21,
+        "z_score": 1.2,
         "active_signals": [
-          "\ud83d\udce3 Reddit (rank 100\u219228, +1200% mentions)"
+          "\ud83d\udce3 Reddit (rank 686\u219229, +1400% mentions)"
         ],
         "components": {
           "reddit_velocity": 100,
@@ -648,13 +661,13 @@
           "insider_activity": 50.0
         }
       },
-      "UP": {
-        "ticker": "UP",
+      "GOOGL": {
+        "ticker": "GOOGL",
         "radar_score": 68.75,
         "stage": "hype_expansion",
-        "z_score": 1.26,
+        "z_score": 2.19,
         "active_signals": [
-          "\ud83d\udce3 Reddit (rank 582\u219237, +450% mentions)"
+          "\ud83d\udce3 Reddit (rank 73\u219219, +425% mentions)"
         ],
         "components": {
           "reddit_velocity": 100,
@@ -665,81 +678,13 @@
           "insider_activity": 50.0
         }
       },
-      "ATS": {
-        "ticker": "ATS",
+      "NET": {
+        "ticker": "NET",
         "radar_score": 68.75,
         "stage": "hype_expansion",
-        "z_score": 1.22,
+        "z_score": 0.65,
         "active_signals": [
-          "\ud83d\udce3 Reddit (rank 666\u219248, +700% mentions)"
-        ],
-        "components": {
-          "reddit_velocity": 100,
-          "stocktwits_sentiment": 50.0,
-          "google_trend_accel": 50.0,
-          "relative_volume": 50.0,
-          "options_flow": 50.0,
-          "insider_activity": 50.0
-        }
-      },
-      "NFLX": {
-        "ticker": "NFLX",
-        "radar_score": 68.75,
-        "stage": "hype_expansion",
-        "z_score": 1.58,
-        "active_signals": [
-          "\ud83d\udce3 Reddit (rank 119\u219244, +700% mentions)"
-        ],
-        "components": {
-          "reddit_velocity": 100,
-          "stocktwits_sentiment": 50.0,
-          "google_trend_accel": 50.0,
-          "relative_volume": 50.0,
-          "options_flow": 50.0,
-          "insider_activity": 50.0
-        }
-      },
-      "ATR": {
-        "ticker": "ATR",
-        "radar_score": 68.75,
-        "stage": "hype_expansion",
-        "z_score": 0.58,
-        "active_signals": [
-          "\ud83d\udce3 Reddit (rank 398\u219265, +400% mentions)"
-        ],
-        "components": {
-          "reddit_velocity": 100,
-          "stocktwits_sentiment": 50.0,
-          "google_trend_accel": 50.0,
-          "relative_volume": 50.0,
-          "options_flow": 50.0,
-          "insider_activity": 50.0
-        }
-      },
-      "GLP": {
-        "ticker": "GLP",
-        "radar_score": 68.75,
-        "stage": "hype_expansion",
-        "z_score": 0.28,
-        "active_signals": [
-          "\ud83d\udce3 Reddit (rank 645\u219219, +1600% mentions)"
-        ],
-        "components": {
-          "reddit_velocity": 100,
-          "stocktwits_sentiment": 50.0,
-          "google_trend_accel": 50.0,
-          "relative_volume": 50.0,
-          "options_flow": 50.0,
-          "insider_activity": 50.0
-        }
-      },
-      "PSA": {
-        "ticker": "PSA",
-        "radar_score": 68.75,
-        "stage": "hype_expansion",
-        "z_score": -0.35,
-        "active_signals": [
-          "\ud83d\udce3 Reddit (rank 184\u219272, +300% mentions)"
+          "\ud83d\udce3 Reddit (rank 379\u219270, +500% mentions)"
         ],
         "components": {
           "reddit_velocity": 100,
@@ -756,41 +701,7 @@
         "stage": "hype_expansion",
         "z_score": 0.67,
         "active_signals": [
-          "\ud83d\udce3 Reddit (rank 317\u219292, +200% mentions)"
-        ],
-        "components": {
-          "reddit_velocity": 100.0,
-          "stocktwits_sentiment": 50.0,
-          "google_trend_accel": 50.0,
-          "relative_volume": 50.0,
-          "options_flow": 50.0,
-          "insider_activity": 50.0
-        }
-      },
-      "PST": {
-        "ticker": "PST",
-        "radar_score": 68.75,
-        "stage": "hype_expansion",
-        "z_score": null,
-        "active_signals": [
-          "\ud83d\udce3 Reddit (rank 470\u219298, +200% mentions)"
-        ],
-        "components": {
-          "reddit_velocity": 100.0,
-          "stocktwits_sentiment": 50.0,
-          "google_trend_accel": 50.0,
-          "relative_volume": 50.0,
-          "options_flow": 50.0,
-          "insider_activity": 50.0
-        }
-      },
-      "VSXY": {
-        "ticker": "VSXY",
-        "radar_score": 68.75,
-        "stage": "hype_expansion",
-        "z_score": 1.96,
-        "active_signals": [
-          "\ud83d\udce3 Reddit (rank 722\u219288, +300% mentions)"
+          "\ud83d\udce3 Reddit (rank 310\u219284, +300% mentions)"
         ],
         "components": {
           "reddit_velocity": 100,
@@ -801,13 +712,13 @@
           "insider_activity": 50.0
         }
       },
-      "NYT": {
-        "ticker": "NYT",
+      "NFLX": {
+        "ticker": "NFLX",
         "radar_score": 68.75,
         "stage": "hype_expansion",
-        "z_score": 1.34,
+        "z_score": 1.57,
         "active_signals": [
-          "\ud83d\udce3 Reddit (rank 85\u219213, +2400% mentions)"
+          "\ud83d\udce3 Reddit (rank 113\u219256, +600% mentions)"
         ],
         "components": {
           "reddit_velocity": 100,
@@ -818,166 +729,13 @@
           "insider_activity": 50.0
         }
       },
-      "CME": {
-        "ticker": "CME",
+      "ATR": {
+        "ticker": "ATR",
         "radar_score": 68.75,
         "stage": "hype_expansion",
-        "z_score": 0.12,
+        "z_score": 0.58,
         "active_signals": [
-          "\ud83d\udce3 Reddit (rank 150\u219271, +300% mentions)"
-        ],
-        "components": {
-          "reddit_velocity": 100,
-          "stocktwits_sentiment": 50.0,
-          "google_trend_accel": 50.0,
-          "relative_volume": 50.0,
-          "options_flow": 50.0,
-          "insider_activity": 50.0
-        }
-      },
-      "MS": {
-        "ticker": "MS",
-        "radar_score": 68.75,
-        "stage": "hype_expansion",
-        "z_score": 0.95,
-        "active_signals": [
-          "\ud83d\udce3 Reddit (rank 213\u219290, +200% mentions)"
-        ],
-        "components": {
-          "reddit_velocity": 100.0,
-          "stocktwits_sentiment": 50.0,
-          "google_trend_accel": 50.0,
-          "relative_volume": 50.0,
-          "options_flow": 50.0,
-          "insider_activity": 50.0
-        }
-      },
-      "PBJ": {
-        "ticker": "PBJ",
-        "radar_score": 68.75,
-        "stage": "hype_expansion",
-        "z_score": 0.93,
-        "active_signals": [
-          "\ud83d\udce3 Reddit (rank 500\u219299, +200% mentions)"
-        ],
-        "components": {
-          "reddit_velocity": 100.0,
-          "stocktwits_sentiment": 50.0,
-          "google_trend_accel": 50.0,
-          "relative_volume": 50.0,
-          "options_flow": 50.0,
-          "insider_activity": 50.0
-        }
-      },
-      "RKLB": {
-        "ticker": "RKLB",
-        "radar_score": 68.75,
-        "stage": "hype_expansion",
-        "z_score": 1.1,
-        "active_signals": [
-          "\ud83d\udce3 Reddit (rank 600\u219283, +300% mentions)"
-        ],
-        "components": {
-          "reddit_velocity": 100,
-          "stocktwits_sentiment": 50.0,
-          "google_trend_accel": 50.0,
-          "relative_volume": 50.0,
-          "options_flow": 50.0,
-          "insider_activity": 50.0
-        }
-      },
-      "TD": {
-        "ticker": "TD",
-        "radar_score": 68.75,
-        "stage": "hype_expansion",
-        "z_score": -0.45,
-        "active_signals": [
-          "\ud83d\udce3 Reddit (rank 228\u219253, +600% mentions)"
-        ],
-        "components": {
-          "reddit_velocity": 100,
-          "stocktwits_sentiment": 50.0,
-          "google_trend_accel": 50.0,
-          "relative_volume": 50.0,
-          "options_flow": 50.0,
-          "insider_activity": 50.0
-        }
-      },
-      "BE": {
-        "ticker": "BE",
-        "radar_score": 68.75,
-        "stage": "hype_expansion",
-        "z_score": 1.85,
-        "active_signals": [
-          "\ud83d\udce3 Reddit (rank 393\u219279, +300% mentions)"
-        ],
-        "components": {
-          "reddit_velocity": 100,
-          "stocktwits_sentiment": 50.0,
-          "google_trend_accel": 50.0,
-          "relative_volume": 50.0,
-          "options_flow": 50.0,
-          "insider_activity": 50.0
-        }
-      },
-      "PLTR": {
-        "ticker": "PLTR",
-        "radar_score": 68.75,
-        "stage": "hype_expansion",
-        "z_score": 1.29,
-        "active_signals": [
-          "\ud83d\udce3 Reddit (rank 403\u219295, +200% mentions)"
-        ],
-        "components": {
-          "reddit_velocity": 100.0,
-          "stocktwits_sentiment": 50.0,
-          "google_trend_accel": 50.0,
-          "relative_volume": 50.0,
-          "options_flow": 50.0,
-          "insider_activity": 50.0
-        }
-      },
-      "IP": {
-        "ticker": "IP",
-        "radar_score": 68.75,
-        "stage": "hype_expansion",
-        "z_score": 1.65,
-        "active_signals": [
-          "\ud83d\udce3 Reddit (rank 173\u219256, +500% mentions)"
-        ],
-        "components": {
-          "reddit_velocity": 100,
-          "stocktwits_sentiment": 50.0,
-          "google_trend_accel": 50.0,
-          "relative_volume": 50.0,
-          "options_flow": 50.0,
-          "insider_activity": 50.0
-        }
-      },
-      "OPEN": {
-        "ticker": "OPEN",
-        "radar_score": 68.75,
-        "stage": "hype_expansion",
-        "z_score": 0.5,
-        "active_signals": [
-          "\ud83d\udce3 Reddit (rank 555\u219242, +800% mentions)"
-        ],
-        "components": {
-          "reddit_velocity": 100,
-          "stocktwits_sentiment": 50.0,
-          "google_trend_accel": 50.0,
-          "relative_volume": 50.0,
-          "options_flow": 50.0,
-          "insider_activity": 50.0
-        }
-      },
-      "NET": {
-        "ticker": "NET",
-        "radar_score": 68.75,
-        "stage": "hype_expansion",
-        "z_score": 0.66,
-        "active_signals": [
-          "\ud83d\udce3 Reddit (rank 384\u219264, +400% mentions)"
+          "\ud83d\udce3 Reddit (rank 393\u219286, +300% mentions)"
         ],
         "components": {
           "reddit_velocity": 100,
@@ -994,7 +752,7 @@
         "stage": "hype_expansion",
         "z_score": 0.77,
         "active_signals": [
-          "\ud83d\udce3 Reddit (rank 235\u219276, +300% mentions)"
+          "\ud83d\udce3 Reddit (rank 228\u219282, +300% mentions)"
         ],
         "components": {
           "reddit_velocity": 100,
@@ -1005,13 +763,13 @@
           "insider_activity": 50.0
         }
       },
-      "UI": {
-        "ticker": "UI",
+      "PSA": {
+        "ticker": "PSA",
         "radar_score": 68.75,
         "stage": "hype_expansion",
-        "z_score": 0.81,
+        "z_score": -0.35,
         "active_signals": [
-          "\ud83d\udce3 Reddit (rank 331\u219246, +700% mentions)"
+          "\ud83d\udce3 Reddit (rank 177\u219280, +300% mentions)"
         ],
         "components": {
           "reddit_velocity": 100,
@@ -1022,13 +780,13 @@
           "insider_activity": 50.0
         }
       },
-      "BYND": {
-        "ticker": "BYND",
+      "TD": {
+        "ticker": "TD",
         "radar_score": 68.75,
         "stage": "hype_expansion",
-        "z_score": 0.36,
+        "z_score": -0.44,
         "active_signals": [
-          "\ud83d\udce3 Reddit (rank 324\u219235, +1000% mentions)"
+          "\ud83d\udce3 Reddit (rank 221\u219249, +700% mentions)"
         ],
         "components": {
           "reddit_velocity": 100,
@@ -1039,166 +797,13 @@
           "insider_activity": 50.0
         }
       },
-      "ULTA": {
-        "ticker": "ULTA",
+      "UP": {
+        "ticker": "UP",
         "radar_score": 68.75,
         "stage": "hype_expansion",
-        "z_score": 0.31,
+        "z_score": 1.26,
         "active_signals": [
-          "\ud83d\udce3 Reddit (rank 192\u219274, +300% mentions)"
-        ],
-        "components": {
-          "reddit_velocity": 100,
-          "stocktwits_sentiment": 50.0,
-          "google_trend_accel": 50.0,
-          "relative_volume": 50.0,
-          "options_flow": 50.0,
-          "insider_activity": 50.0
-        }
-      },
-      "SMH": {
-        "ticker": "SMH",
-        "radar_score": 68.75,
-        "stage": "hype_expansion",
-        "z_score": 1.33,
-        "active_signals": [
-          "\ud83d\udce3 Reddit (rank 417\u219267, +400% mentions)"
-        ],
-        "components": {
-          "reddit_velocity": 100,
-          "stocktwits_sentiment": 50.0,
-          "google_trend_accel": 50.0,
-          "relative_volume": 50.0,
-          "options_flow": 50.0,
-          "insider_activity": 50.0
-        }
-      },
-      "NOK": {
-        "ticker": "NOK",
-        "radar_score": 68.75,
-        "stage": "hype_expansion",
-        "z_score": null,
-        "active_signals": [
-          "\ud83d\udce3 Reddit (rank 361\u219278, +300% mentions)"
-        ],
-        "components": {
-          "reddit_velocity": 100,
-          "stocktwits_sentiment": 50.0,
-          "google_trend_accel": 50.0,
-          "relative_volume": 50.0,
-          "options_flow": 50.0,
-          "insider_activity": 50.0
-        }
-      },
-      "WH": {
-        "ticker": "WH",
-        "radar_score": 68.75,
-        "stage": "hype_expansion",
-        "z_score": 1.0,
-        "active_signals": [
-          "\ud83d\udce3 Reddit (rank 231\u219275, +300% mentions)"
-        ],
-        "components": {
-          "reddit_velocity": 100,
-          "stocktwits_sentiment": 50.0,
-          "google_trend_accel": 50.0,
-          "relative_volume": 50.0,
-          "options_flow": 50.0,
-          "insider_activity": 50.0
-        }
-      },
-      "INTC": {
-        "ticker": "INTC",
-        "radar_score": 68.75,
-        "stage": "hype_expansion",
-        "z_score": 1.88,
-        "active_signals": [
-          "\ud83d\udce3 Reddit (rank 79\u219220, +700% mentions)"
-        ],
-        "components": {
-          "reddit_velocity": 100,
-          "stocktwits_sentiment": 50.0,
-          "google_trend_accel": 50.0,
-          "relative_volume": 50.0,
-          "options_flow": 50.0,
-          "insider_activity": 50.0
-        }
-      },
-      "EU": {
-        "ticker": "EU",
-        "radar_score": 68.75,
-        "stage": "hype_expansion",
-        "z_score": 1.48,
-        "active_signals": [
-          "\ud83d\udce3 Reddit (rank 660\u219247, +700% mentions)"
-        ],
-        "components": {
-          "reddit_velocity": 100,
-          "stocktwits_sentiment": 50.0,
-          "google_trend_accel": 50.0,
-          "relative_volume": 50.0,
-          "options_flow": 50.0,
-          "insider_activity": 50.0
-        }
-      },
-      "GO": {
-        "ticker": "GO",
-        "radar_score": 68.75,
-        "stage": "hype_expansion",
-        "z_score": 1.01,
-        "active_signals": [
-          "\ud83d\udce3 Reddit (rank 314\u219291, +200% mentions)"
-        ],
-        "components": {
-          "reddit_velocity": 100.0,
-          "stocktwits_sentiment": 50.0,
-          "google_trend_accel": 50.0,
-          "relative_volume": 50.0,
-          "options_flow": 50.0,
-          "insider_activity": 50.0
-        }
-      },
-      "IREN": {
-        "ticker": "IREN",
-        "radar_score": 68.75,
-        "stage": "hype_expansion",
-        "z_score": 1.75,
-        "active_signals": [
-          "\ud83d\udce3 Reddit (rank 609\u219269, +400% mentions)"
-        ],
-        "components": {
-          "reddit_velocity": 100,
-          "stocktwits_sentiment": 50.0,
-          "google_trend_accel": 50.0,
-          "relative_volume": 50.0,
-          "options_flow": 50.0,
-          "insider_activity": 50.0
-        }
-      },
-      "PB": {
-        "ticker": "PB",
-        "radar_score": 68.75,
-        "stage": "hype_expansion",
-        "z_score": -0.03,
-        "active_signals": [
-          "\ud83d\udce3 Reddit (rank 299\u219225, +1400% mentions)"
-        ],
-        "components": {
-          "reddit_velocity": 100,
-          "stocktwits_sentiment": 50.0,
-          "google_trend_accel": 50.0,
-          "relative_volume": 50.0,
-          "options_flow": 50.0,
-          "insider_activity": 50.0
-        }
-      },
-      "PANW": {
-        "ticker": "PANW",
-        "radar_score": 68.75,
-        "stage": "hype_expansion",
-        "z_score": 0.52,
-        "active_signals": [
-          "\ud83d\udce3 Reddit (rank 359\u219261, +500% mentions)"
+          "\ud83d\udce3 Reddit (rank 576\u219230, +600% mentions)"
         ],
         "components": {
           "reddit_velocity": 100,
@@ -1215,7 +820,279 @@
         "stage": "hype_expansion",
         "z_score": 0.58,
         "active_signals": [
-          "\ud83d\udce3 Reddit (rank 342\u219240, +900% mentions)"
+          "\ud83d\udce3 Reddit (rank 336\u219259, +250% mentions)"
+        ],
+        "components": {
+          "reddit_velocity": 100,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 50.0,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      "ATS": {
+        "ticker": "ATS",
+        "radar_score": 68.75,
+        "stage": "hype_expansion",
+        "z_score": 1.11,
+        "active_signals": [
+          "\ud83d\udce3 Reddit (rank 661\u219255, +700% mentions)"
+        ],
+        "components": {
+          "reddit_velocity": 100,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 50.0,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      "MRVL": {
+        "ticker": "MRVL",
+        "radar_score": 68.75,
+        "stage": "hype_expansion",
+        "z_score": 1.16,
+        "active_signals": [
+          "\ud83d\udce3 Reddit (rank 256\u219296, +200% mentions)"
+        ],
+        "components": {
+          "reddit_velocity": 100.0,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 50.0,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      "TQQQ": {
+        "ticker": "TQQQ",
+        "radar_score": 68.75,
+        "stage": "hype_expansion",
+        "z_score": 1.75,
+        "active_signals": [
+          "\ud83d\udce3 Reddit (rank 453\u219274, +500% mentions)"
+        ],
+        "components": {
+          "reddit_velocity": 100,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 50.0,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      "WH": {
+        "ticker": "WH",
+        "radar_score": 68.75,
+        "stage": "hype_expansion",
+        "z_score": 1.0,
+        "active_signals": [
+          "\ud83d\udce3 Reddit (rank 224\u219278, +400% mentions)"
+        ],
+        "components": {
+          "reddit_velocity": 100,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 50.0,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      "MS": {
+        "ticker": "MS",
+        "radar_score": 68.75,
+        "stage": "hype_expansion",
+        "z_score": 0.95,
+        "active_signals": [
+          "\ud83d\udce3 Reddit (rank 206\u219295, +200% mentions)"
+        ],
+        "components": {
+          "reddit_velocity": 100.0,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 50.0,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      "EU": {
+        "ticker": "EU",
+        "radar_score": 68.75,
+        "stage": "hype_expansion",
+        "z_score": 1.48,
+        "active_signals": [
+          "\ud83d\udce3 Reddit (rank 655\u219245, +800% mentions)"
+        ],
+        "components": {
+          "reddit_velocity": 100,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 50.0,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      "PLTR": {
+        "ticker": "PLTR",
+        "radar_score": 68.75,
+        "stage": "hype_expansion",
+        "z_score": 1.29,
+        "active_signals": [
+          "\ud83d\udce3 Reddit (rank 398\u219287, +300% mentions)"
+        ],
+        "components": {
+          "reddit_velocity": 100,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 50.0,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      "IREN": {
+        "ticker": "IREN",
+        "radar_score": 68.75,
+        "stage": "hype_expansion",
+        "z_score": 1.74,
+        "active_signals": [
+          "\ud83d\udce3 Reddit (rank 603\u219254, +700% mentions)"
+        ],
+        "components": {
+          "reddit_velocity": 100,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 50.0,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      "PB": {
+        "ticker": "PB",
+        "radar_score": 68.75,
+        "stage": "hype_expansion",
+        "z_score": -0.03,
+        "active_signals": [
+          "\ud83d\udce3 Reddit (rank 292\u219228, +1400% mentions)"
+        ],
+        "components": {
+          "reddit_velocity": 100,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 50.0,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      "ULTA": {
+        "ticker": "ULTA",
+        "radar_score": 68.75,
+        "stage": "hype_expansion",
+        "z_score": 0.3,
+        "active_signals": [
+          "\ud83d\udce3 Reddit (rank 185\u219281, +300% mentions)"
+        ],
+        "components": {
+          "reddit_velocity": 100,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 50.0,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      "OPEN": {
+        "ticker": "OPEN",
+        "radar_score": 68.75,
+        "stage": "hype_expansion",
+        "z_score": 0.49,
+        "active_signals": [
+          "\ud83d\udce3 Reddit (rank 549\u219262, +600% mentions)"
+        ],
+        "components": {
+          "reddit_velocity": 100,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 50.0,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      "PANW": {
+        "ticker": "PANW",
+        "radar_score": 68.75,
+        "stage": "hype_expansion",
+        "z_score": 0.52,
+        "active_signals": [
+          "\ud83d\udce3 Reddit (rank 353\u219260, +600% mentions)"
+        ],
+        "components": {
+          "reddit_velocity": 100,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 50.0,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      "SMH": {
+        "ticker": "SMH",
+        "radar_score": 68.75,
+        "stage": "hype_expansion",
+        "z_score": 1.32,
+        "active_signals": [
+          "\ud83d\udce3 Reddit (rank 412\u219261, +600% mentions)"
+        ],
+        "components": {
+          "reddit_velocity": 100,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 50.0,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      "VSXY": {
+        "ticker": "VSXY",
+        "radar_score": 68.75,
+        "stage": "hype_expansion",
+        "z_score": 1.8,
+        "active_signals": [
+          "\ud83d\udce3 Reddit (rank 718\u219276, +500% mentions)"
+        ],
+        "components": {
+          "reddit_velocity": 100,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 50.0,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      "NYT": {
+        "ticker": "NYT",
+        "radar_score": 68.75,
+        "stage": "hype_expansion",
+        "z_score": 1.33,
+        "active_signals": [
+          "\ud83d\udce3 Reddit (rank 82\u219215, +2400% mentions)"
+        ],
+        "components": {
+          "reddit_velocity": 100,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 50.0,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      "AG": {
+        "ticker": "AG",
+        "radar_score": 68.75,
+        "stage": "hype_expansion",
+        "z_score": 0.11,
+        "active_signals": [
+          "\ud83d\udce3 Reddit (rank 372\u219213, +520% mentions)"
         ],
         "components": {
           "reddit_velocity": 100,
@@ -1230,9 +1107,9 @@
         "ticker": "CD",
         "radar_score": 68.75,
         "stage": "hype_expansion",
-        "z_score": 1.1,
+        "z_score": 1.09,
         "active_signals": [
-          "\ud83d\udce3 Reddit (rank 619\u219238, +1000% mentions)"
+          "\ud83d\udce3 Reddit (rank 613\u219239, +1000% mentions)"
         ],
         "components": {
           "reddit_velocity": 100,
@@ -1243,13 +1120,30 @@
           "insider_activity": 50.0
         }
       },
-      "IG": {
-        "ticker": "IG",
+      "IP": {
+        "ticker": "IP",
         "radar_score": 68.75,
         "stage": "hype_expansion",
-        "z_score": 0.45,
+        "z_score": 1.64,
         "active_signals": [
-          "\ud83d\udce3 Reddit (rank 434\u219297, +200% mentions)"
+          "\ud83d\udce3 Reddit (rank 166\u219267, +500% mentions)"
+        ],
+        "components": {
+          "reddit_velocity": 100,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 50.0,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      "CME": {
+        "ticker": "CME",
+        "radar_score": 68.75,
+        "stage": "hype_expansion",
+        "z_score": 0.12,
+        "active_signals": [
+          "\ud83d\udce3 Reddit (rank 143\u219293, +200% mentions)"
         ],
         "components": {
           "reddit_velocity": 100.0,
@@ -1260,16 +1154,16 @@
           "insider_activity": 50.0
         }
       },
-      "GOOGL": {
-        "ticker": "GOOGL",
-        "radar_score": 68.2,
+      "TTWO": {
+        "ticker": "TTWO",
+        "radar_score": 68.75,
         "stage": "hype_expansion",
-        "z_score": 2.15,
+        "z_score": 1.22,
         "active_signals": [
-          "\ud83d\udce3 Reddit (rank 75\u219227, +275% mentions)"
+          "\ud83d\udce3 Reddit (rank 184\u219294, +200% mentions)"
         ],
         "components": {
-          "reddit_velocity": 98.0,
+          "reddit_velocity": 100.0,
           "stocktwits_sentiment": 50.0,
           "google_trend_accel": 50.0,
           "relative_volume": 50.0,
@@ -1277,16 +1171,118 @@
           "insider_activity": 50.0
         }
       },
-      "TP": {
-        "ticker": "TP",
-        "radar_score": 66.28,
+      "GO": {
+        "ticker": "GO",
+        "radar_score": 68.5,
         "stage": "hype_expansion",
-        "z_score": 0.56,
+        "z_score": 0.99,
         "active_signals": [
-          "\ud83d\udce3 Reddit (rank 104\u219263, +200% mentions)"
+          "\ud83d\udce3 Reddit (rank 307\u219283, +300% mentions)"
         ],
         "components": {
-          "reddit_velocity": 91.0,
+          "reddit_velocity": 100,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 48.45,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      "GLP": {
+        "ticker": "GLP",
+        "radar_score": 68.49,
+        "stage": "hype_expansion",
+        "z_score": 0.21,
+        "active_signals": [
+          "\ud83d\udce3 Reddit (rank 640\u219223, +1700% mentions)"
+        ],
+        "components": {
+          "reddit_velocity": 100,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 48.39,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      "UI": {
+        "ticker": "UI",
+        "radar_score": 68.31,
+        "stage": "hype_expansion",
+        "z_score": 0.76,
+        "active_signals": [
+          "\ud83d\udce3 Reddit (rank 325\u219244, +800% mentions)"
+        ],
+        "components": {
+          "reddit_velocity": 100,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 47.33,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      "NOK": {
+        "ticker": "NOK",
+        "radar_score": 67.23,
+        "stage": "hype_expansion",
+        "z_score": null,
+        "active_signals": [
+          "\ud83d\udce3 Reddit (rank 355\u219285, +300% mentions)"
+        ],
+        "components": {
+          "reddit_velocity": 100,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 40.82,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      "RKLB": {
+        "ticker": "RKLB",
+        "radar_score": 67.21,
+        "stage": "hype_expansion",
+        "z_score": 0.99,
+        "active_signals": [
+          "\ud83d\udce3 Reddit (rank 594\u219253, +700% mentions)"
+        ],
+        "components": {
+          "reddit_velocity": 100,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 40.68,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      "INTC": {
+        "ticker": "INTC",
+        "radar_score": 66.07,
+        "stage": "hype_expansion",
+        "z_score": 1.64,
+        "active_signals": [
+          "\ud83d\udce3 Reddit (rank 77\u219221, +533% mentions)"
+        ],
+        "components": {
+          "reddit_velocity": 100,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 33.75,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      "FOR": {
+        "ticker": "FOR",
+        "radar_score": 66.0,
+        "stage": "hype_expansion",
+        "z_score": 1.06,
+        "active_signals": [
+          "\ud83d\udce3 Reddit (rank 92\u219252, +300% mentions)"
+        ],
+        "components": {
+          "reddit_velocity": 90.0,
           "stocktwits_sentiment": 50.0,
           "google_trend_accel": 50.0,
           "relative_volume": 50.0,
@@ -1296,62 +1292,11 @@
       },
       "ICE": {
         "ticker": "ICE",
-        "radar_score": 65.18,
-        "stage": "hype_expansion",
-        "z_score": 0.8,
-        "active_signals": [
-          "\ud83d\udce3 Reddit (rank 82\u219245, +300% mentions)"
-        ],
-        "components": {
-          "reddit_velocity": 87.0,
-          "stocktwits_sentiment": 50.0,
-          "google_trend_accel": 50.0,
-          "relative_volume": 50.0,
-          "options_flow": 50.0,
-          "insider_activity": 50.0
-        }
-      },
-      "CIA": {
-        "ticker": "CIA",
-        "radar_score": 64.62,
-        "stage": "hype_expansion",
-        "z_score": 1.15,
-        "active_signals": [
-          "\ud83d\udce3 Reddit (rank 49\u219214, +500% mentions)"
-        ],
-        "components": {
-          "reddit_velocity": 85.0,
-          "stocktwits_sentiment": 50.0,
-          "google_trend_accel": 50.0,
-          "relative_volume": 50.0,
-          "options_flow": 50.0,
-          "insider_activity": 50.0
-        }
-      },
-      "META": {
-        "ticker": "META",
-        "radar_score": 64.35,
-        "stage": "hype_expansion",
-        "z_score": 1.84,
-        "active_signals": [
-          "\ud83d\udce3 Reddit (rank 51\u219217, +533% mentions)"
-        ],
-        "components": {
-          "reddit_velocity": 84.0,
-          "stocktwits_sentiment": 50.0,
-          "google_trend_accel": 50.0,
-          "relative_volume": 50.0,
-          "options_flow": 50.0,
-          "insider_activity": 50.0
-        }
-      },
-      "SOXS": {
-        "ticker": "SOXS",
         "radar_score": 64.08,
         "stage": "hype_expansion",
-        "z_score": 0.82,
+        "z_score": 0.72,
         "active_signals": [
-          "\ud83d\udce3 Reddit (rank 69\u219236, +267% mentions)"
+          "\ud83d\udce3 Reddit (rank 80\u219247, +700% mentions)"
         ],
         "components": {
           "reddit_velocity": 83.0,
@@ -1362,16 +1307,16 @@
           "insider_activity": 50.0
         }
       },
-      "ON": {
-        "ticker": "ON",
-        "radar_score": 63.25,
+      "META": {
+        "ticker": "META",
+        "radar_score": 63.8,
         "stage": "hype_expansion",
-        "z_score": 1.15,
+        "z_score": 1.78,
         "active_signals": [
-          "\ud83d\udce3 Reddit (rank 84\u219254, +250% mentions)"
+          "\ud83d\udce3 Reddit (rank 48\u219216, +733% mentions)"
         ],
         "components": {
-          "reddit_velocity": 80.0,
+          "reddit_velocity": 82.0,
           "stocktwits_sentiment": 50.0,
           "google_trend_accel": 50.0,
           "relative_volume": 50.0,
@@ -1379,13 +1324,64 @@
           "insider_activity": 50.0
         }
       },
-      "CBOE": {
-        "ticker": "CBOE",
+      "SOXS": {
+        "ticker": "SOXS",
+        "radar_score": 63.53,
+        "stage": "hype_expansion",
+        "z_score": 0.77,
+        "active_signals": [
+          "\ud83d\udce3 Reddit (rank 68\u219237, +267% mentions)"
+        ],
+        "components": {
+          "reddit_velocity": 81.0,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 50.0,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      "ON": {
+        "ticker": "ON",
+        "radar_score": 63.53,
+        "stage": "hype_expansion",
+        "z_score": 1.17,
+        "active_signals": [
+          "\ud83d\udce3 Reddit (rank 81\u219250, +300% mentions)"
+        ],
+        "components": {
+          "reddit_velocity": 81.0,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 50.0,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      "AMZN": {
+        "ticker": "AMZN",
         "radar_score": 62.98,
         "stage": "hype_expansion",
-        "z_score": 0.21,
+        "z_score": 1.71,
         "active_signals": [
-          "\ud83d\udce3 Reddit (rank 81\u219252, +250% mentions)"
+          "\ud83d\udce3 Reddit (rank 75\u219246, +300% mentions)"
+        ],
+        "components": {
+          "reddit_velocity": 79.0,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 50.0,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      "CIA": {
+        "ticker": "CIA",
+        "radar_score": 62.98,
+        "stage": "hype_expansion",
+        "z_score": 1.02,
+        "active_signals": [
+          "\ud83d\udce3 Reddit (rank 46\u219217, +633% mentions)"
         ],
         "components": {
           "reddit_velocity": 79.0,
@@ -1398,14 +1394,14 @@
       },
       "SPCX": {
         "ticker": "SPCX",
-        "radar_score": 62.98,
+        "radar_score": 62.43,
         "stage": "hype_expansion",
-        "z_score": 2.46,
+        "z_score": 2.36,
         "active_signals": [
-          "\ud83d\udce3 Reddit (rank 37\u21928, +514% mentions)"
+          "\ud83d\udce3 Reddit (rank 34\u21927, +750% mentions)"
         ],
         "components": {
-          "reddit_velocity": 79.0,
+          "reddit_velocity": 77.0,
           "stocktwits_sentiment": 50.0,
           "google_trend_accel": 50.0,
           "relative_volume": 50.0,
@@ -1413,16 +1409,16 @@
           "insider_activity": 50.0
         }
       },
-      "AMZN": {
-        "ticker": "AMZN",
-        "radar_score": 62.7,
+      "SNDK": {
+        "ticker": "SNDK",
+        "radar_score": 62.43,
         "stage": "hype_expansion",
-        "z_score": 1.68,
+        "z_score": 2.52,
         "active_signals": [
-          "\ud83d\udce3 Reddit (rank 77\u219249, +250% mentions)"
+          "\ud83d\udce3 Reddit (rank 38\u219211, +300% mentions)"
         ],
         "components": {
-          "reddit_velocity": 78.0,
+          "reddit_velocity": 77.0,
           "stocktwits_sentiment": 50.0,
           "google_trend_accel": 50.0,
           "relative_volume": 50.0,
@@ -1436,7 +1432,7 @@
         "stage": "hype_expansion",
         "z_score": 0.71,
         "active_signals": [
-          "\ud83d\udce3 Reddit (rank 354\u219293, +100% mentions)"
+          "\ud83d\udce3 Reddit (rank 348\u219299, +100% mentions)"
         ],
         "components": {
           "reddit_velocity": 75.0,
@@ -1447,16 +1443,16 @@
           "insider_activity": 50.0
         }
       },
-      "ADP": {
-        "ticker": "ADP",
-        "radar_score": 61.6,
+      "CBOE": {
+        "ticker": "CBOE",
+        "radar_score": 61.05,
         "stage": "hype_expansion",
-        "z_score": -0.06,
+        "z_score": 0.03,
         "active_signals": [
-          "\ud83d\udce3 Reddit (rank 138\u219289, +100% mentions)"
+          "\ud83d\udce3 Reddit (rank 79\u219257, +250% mentions)"
         ],
         "components": {
-          "reddit_velocity": 74.0,
+          "reddit_velocity": 72.0,
           "stocktwits_sentiment": 50.0,
           "google_trend_accel": 50.0,
           "relative_volume": 50.0,
@@ -1466,14 +1462,14 @@
       },
       "GOOG": {
         "ticker": "GOOG",
-        "radar_score": 59.95,
-        "stage": "early_accumulation",
-        "z_score": 1.92,
+        "radar_score": 61.05,
+        "stage": "hype_expansion",
+        "z_score": 2.06,
         "active_signals": [
-          "\ud83d\udce3 Reddit (rank 42\u219224, +200% mentions)"
+          "\ud83d\udce3 Reddit (rank 40\u219218, +320% mentions)"
         ],
         "components": {
-          "reddit_velocity": 68.0,
+          "reddit_velocity": 72.0,
           "stocktwits_sentiment": 50.0,
           "google_trend_accel": 50.0,
           "relative_volume": 50.0,
@@ -1481,16 +1477,16 @@
           "insider_activity": 50.0
         }
       },
-      "FMCC": {
-        "ticker": "FMCC",
-        "radar_score": 59.13,
-        "stage": "early_accumulation",
-        "z_score": -0.34,
+      "TP": {
+        "ticker": "TP",
+        "radar_score": 60.78,
+        "stage": "hype_expansion",
+        "z_score": 0.16,
         "active_signals": [
-          "\ud83d\udce3 Reddit (rank 102\u219287, +300% mentions)"
+          "\ud83d\udce3 Reddit (rank 98\u219277, +200% mentions)"
         ],
         "components": {
-          "reddit_velocity": 65.0,
+          "reddit_velocity": 71.0,
           "stocktwits_sentiment": 50.0,
           "google_trend_accel": 50.0,
           "relative_volume": 50.0,
@@ -1498,16 +1494,16 @@
           "insider_activity": 50.0
         }
       },
-      "FNMA": {
-        "ticker": "FNMA",
-        "radar_score": 59.13,
+      "ASTS": {
+        "ticker": "ASTS",
+        "radar_score": 59.4,
         "stage": "early_accumulation",
-        "z_score": -0.48,
+        "z_score": 1.34,
         "active_signals": [
-          "\ud83d\udce3 Reddit (rank 101\u219286, +300% mentions)"
+          "\ud83d\udce3 Reddit (rank 54\u219238, +267% mentions)"
         ],
         "components": {
-          "reddit_velocity": 65.0,
+          "reddit_velocity": 66.0,
           "stocktwits_sentiment": 50.0,
           "google_trend_accel": 50.0,
           "relative_volume": 50.0,
@@ -1515,50 +1511,16 @@
           "insider_activity": 50.0
         }
       },
-      "LOT": {
-        "ticker": "LOT",
+      "ADP": {
+        "ticker": "ADP",
         "radar_score": 58.85,
         "stage": "early_accumulation",
-        "z_score": 0.81,
+        "z_score": -0.56,
         "active_signals": [
-          "\ud83d\udce3 Reddit (rank 99\u219285, +300% mentions)"
+          "\ud83d\udce3 Reddit (rank 131\u219292, +100% mentions)"
         ],
         "components": {
           "reddit_velocity": 64.0,
-          "stocktwits_sentiment": 50.0,
-          "google_trend_accel": 50.0,
-          "relative_volume": 50.0,
-          "options_flow": 50.0,
-          "insider_activity": 50.0
-        }
-      },
-      "SNDK": {
-        "ticker": "SNDK",
-        "radar_score": 57.99,
-        "stage": "early_accumulation",
-        "z_score": 1.85,
-        "active_signals": [
-          "\ud83d\udce3 Reddit (rank 29\u219215, +188% mentions)"
-        ],
-        "components": {
-          "reddit_velocity": 60.88,
-          "stocktwits_sentiment": 50.0,
-          "google_trend_accel": 50.0,
-          "relative_volume": 50.0,
-          "options_flow": 50.0,
-          "insider_activity": 50.0
-        }
-      },
-      "TQQQ": {
-        "ticker": "TQQQ",
-        "radar_score": 57.75,
-        "stage": "early_accumulation",
-        "z_score": 0.86,
-        "active_signals": [
-          "\ud83d\udce3 Reddit (rank 90\u219280, +300% mentions)"
-        ],
-        "components": {
-          "reddit_velocity": 60.0,
           "stocktwits_sentiment": 50.0,
           "google_trend_accel": 50.0,
           "relative_volume": 50.0,
@@ -1572,7 +1534,7 @@
         "stage": "early_accumulation",
         "z_score": 1.51,
         "active_signals": [
-          "\ud83d\udce3 Reddit (rank 12\u21922, +1089% mentions)"
+          "\ud83d\udce3 Reddit (rank 12\u21922, +1389% mentions)"
         ],
         "components": {
           "reddit_velocity": 60.0,
@@ -1583,16 +1545,50 @@
           "insider_activity": 50.0
         }
       },
-      "MU": {
-        "ticker": "MU",
-        "radar_score": 56.93,
+      "ORCL": {
+        "ticker": "ORCL",
+        "radar_score": 57.68,
         "stage": "early_accumulation",
-        "z_score": 2.06,
+        "z_score": 0.45,
         "active_signals": [
           "\u26aa No strong individual signal \u2014 composite score only"
         ],
         "components": {
-          "reddit_velocity": 57.0,
+          "reddit_velocity": 59.75,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 50.0,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      "MU": {
+        "ticker": "MU",
+        "radar_score": 57.48,
+        "stage": "early_accumulation",
+        "z_score": 2.15,
+        "active_signals": [
+          "\u26aa No strong individual signal \u2014 composite score only"
+        ],
+        "components": {
+          "reddit_velocity": 59.0,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 50.0,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      "AAPL": {
+        "ticker": "AAPL",
+        "radar_score": 57.2,
+        "stage": "early_accumulation",
+        "z_score": 1.26,
+        "active_signals": [
+          "\u26aa No strong individual signal \u2014 composite score only"
+        ],
+        "components": {
+          "reddit_velocity": 58.0,
           "stocktwits_sentiment": 50.0,
           "google_trend_accel": 50.0,
           "relative_volume": 50.0,
@@ -1602,14 +1598,14 @@
       },
       "MSFT": {
         "ticker": "MSFT",
-        "radar_score": 55.48,
+        "radar_score": 56.65,
         "stage": "early_accumulation",
-        "z_score": 0.89,
+        "z_score": 0.99,
         "active_signals": [
           "\u26aa No strong individual signal \u2014 composite score only"
         ],
         "components": {
-          "reddit_velocity": 51.75,
+          "reddit_velocity": 56.0,
           "stocktwits_sentiment": 50.0,
           "google_trend_accel": 50.0,
           "relative_volume": 50.0,
@@ -1617,16 +1613,67 @@
           "insider_activity": 50.0
         }
       },
-      "MAGA": {
-        "ticker": "MAGA",
-        "radar_score": 55.0,
+      "FMCC": {
+        "ticker": "FMCC",
+        "radar_score": 56.38,
         "stage": "early_accumulation",
-        "z_score": 0.43,
+        "z_score": -1.31,
         "active_signals": [
           "\u26aa No strong individual signal \u2014 composite score only"
         ],
         "components": {
-          "reddit_velocity": 50.0,
+          "reddit_velocity": 55.0,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 50.0,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      "FNMA": {
+        "ticker": "FNMA",
+        "radar_score": 56.38,
+        "stage": "early_accumulation",
+        "z_score": -1.53,
+        "active_signals": [
+          "\u26aa No strong individual signal \u2014 composite score only"
+        ],
+        "components": {
+          "reddit_velocity": 55.0,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 50.0,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      "LINK": {
+        "ticker": "LINK",
+        "radar_score": 56.38,
+        "stage": "early_accumulation",
+        "z_score": 0.76,
+        "active_signals": [
+          "\u26aa No strong individual signal \u2014 composite score only"
+        ],
+        "components": {
+          "reddit_velocity": 55.0,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 50.0,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      "SMCI": {
+        "ticker": "SMCI",
+        "radar_score": 55.83,
+        "stage": "early_accumulation",
+        "z_score": 0.47,
+        "active_signals": [
+          "\u26aa No strong individual signal \u2014 composite score only"
+        ],
+        "components": {
+          "reddit_velocity": 53.0,
           "stocktwits_sentiment": 50.0,
           "google_trend_accel": 50.0,
           "relative_volume": 50.0,
@@ -1638,7 +1685,7 @@
         "ticker": "NVDA",
         "radar_score": 55.0,
         "stage": "early_accumulation",
-        "z_score": 1.64,
+        "z_score": 1.63,
         "active_signals": [
           "\u26aa No strong individual signal \u2014 composite score only"
         ],
@@ -1651,16 +1698,16 @@
           "insider_activity": 50.0
         }
       },
-      "AAPL": {
-        "ticker": "AAPL",
-        "radar_score": 53.48,
+      "SPY": {
+        "ticker": "SPY",
+        "radar_score": 52.66,
         "stage": "early_accumulation",
-        "z_score": 0.86,
+        "z_score": 1.3,
         "active_signals": [
           "\u26aa No strong individual signal \u2014 composite score only"
         ],
         "components": {
-          "reddit_velocity": 44.5,
+          "reddit_velocity": 41.49,
           "stocktwits_sentiment": 50.0,
           "google_trend_accel": 50.0,
           "relative_volume": 50.0,
@@ -1668,45 +1715,11 @@
           "insider_activity": 50.0
         }
       },
-      "CRWV": {
-        "ticker": "CRWV",
-        "radar_score": 52.02,
-        "stage": "early_accumulation",
-        "z_score": 0.52,
-        "active_signals": [
-          "\u26aa No strong individual signal \u2014 composite score only"
-        ],
-        "components": {
-          "reddit_velocity": 39.17,
-          "stocktwits_sentiment": 50.0,
-          "google_trend_accel": 50.0,
-          "relative_volume": 50.0,
-          "options_flow": 50.0,
-          "insider_activity": 50.0
-        }
-      },
-      "FOR": {
-        "ticker": "FOR",
+      "MAGA": {
+        "ticker": "MAGA",
         "radar_score": 51.98,
         "stage": "early_accumulation",
-        "z_score": 0.05,
-        "active_signals": [
-          "\u26aa No strong individual signal \u2014 composite score only"
-        ],
-        "components": {
-          "reddit_velocity": 39.0,
-          "stocktwits_sentiment": 50.0,
-          "google_trend_accel": 50.0,
-          "relative_volume": 50.0,
-          "options_flow": 50.0,
-          "insider_activity": 50.0
-        }
-      },
-      "ORCL": {
-        "ticker": "ORCL",
-        "radar_score": 51.98,
-        "stage": "early_accumulation",
-        "z_score": 0.06,
+        "z_score": 0.18,
         "active_signals": [
           "\u26aa No strong individual signal \u2014 composite score only"
         ],
@@ -1721,14 +1734,14 @@
       },
       "ET": {
         "ticker": "ET",
-        "radar_score": 51.83,
+        "radar_score": 51.61,
         "stage": "early_accumulation",
-        "z_score": 0.63,
+        "z_score": 0.6,
         "active_signals": [
           "\u26aa No strong individual signal \u2014 composite score only"
         ],
         "components": {
-          "reddit_velocity": 38.46,
+          "reddit_velocity": 37.67,
           "stocktwits_sentiment": 50.0,
           "google_trend_accel": 50.0,
           "relative_volume": 50.0,
@@ -1738,14 +1751,14 @@
       },
       "IBKR": {
         "ticker": "IBKR",
-        "radar_score": 51.18,
+        "radar_score": 50.94,
         "stage": "early_accumulation",
-        "z_score": -0.08,
+        "z_score": -0.09,
         "active_signals": [
           "\u26aa No strong individual signal \u2014 composite score only"
         ],
         "components": {
-          "reddit_velocity": 36.12,
+          "reddit_velocity": 35.25,
           "stocktwits_sentiment": 50.0,
           "google_trend_accel": 50.0,
           "relative_volume": 50.0,
@@ -1755,65 +1768,14 @@
       },
       "AM": {
         "ticker": "AM",
-        "radar_score": 50.24,
+        "radar_score": 50.85,
         "stage": "early_accumulation",
-        "z_score": 0.42,
+        "z_score": 0.49,
         "active_signals": [
           "\u26aa No strong individual signal \u2014 composite score only"
         ],
         "components": {
-          "reddit_velocity": 32.69,
-          "stocktwits_sentiment": 50.0,
-          "google_trend_accel": 50.0,
-          "relative_volume": 50.0,
-          "options_flow": 50.0,
-          "insider_activity": 50.0
-        }
-      },
-      "HR": {
-        "ticker": "HR",
-        "radar_score": 48.95,
-        "stage": "early_accumulation",
-        "z_score": -0.1,
-        "active_signals": [
-          "\u26aa No strong individual signal \u2014 composite score only"
-        ],
-        "components": {
-          "reddit_velocity": 28.0,
-          "stocktwits_sentiment": 50.0,
-          "google_trend_accel": 50.0,
-          "relative_volume": 50.0,
-          "options_flow": 50.0,
-          "insider_activity": 50.0
-        }
-      },
-      "SMCI": {
-        "ticker": "SMCI",
-        "radar_score": 48.95,
-        "stage": "early_accumulation",
-        "z_score": -0.06,
-        "active_signals": [
-          "\u26aa No strong individual signal \u2014 composite score only"
-        ],
-        "components": {
-          "reddit_velocity": 28.0,
-          "stocktwits_sentiment": 50.0,
-          "google_trend_accel": 50.0,
-          "relative_volume": 50.0,
-          "options_flow": 50.0,
-          "insider_activity": 50.0
-        }
-      },
-      "SPY": {
-        "ticker": "SPY",
-        "radar_score": 48.73,
-        "stage": "early_accumulation",
-        "z_score": 0.55,
-        "active_signals": [
-          "\u26aa No strong individual signal \u2014 composite score only"
-        ],
-        "components": {
-          "reddit_velocity": 27.22,
+          "reddit_velocity": 34.93,
           "stocktwits_sentiment": 50.0,
           "google_trend_accel": 50.0,
           "relative_volume": 50.0,
@@ -1823,14 +1785,31 @@
       },
       "QQQ": {
         "ticker": "QQQ",
-        "radar_score": 47.7,
+        "radar_score": 49.51,
         "stage": "early_accumulation",
-        "z_score": 0.37,
+        "z_score": 0.74,
         "active_signals": [
           "\u26aa No strong individual signal \u2014 composite score only"
         ],
         "components": {
-          "reddit_velocity": 23.44,
+          "reddit_velocity": 30.03,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 50.0,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      "CRWV": {
+        "ticker": "CRWV",
+        "radar_score": 48.95,
+        "stage": "early_accumulation",
+        "z_score": 0.24,
+        "active_signals": [
+          "\u26aa No strong individual signal \u2014 composite score only"
+        ],
+        "components": {
+          "reddit_velocity": 28.0,
           "stocktwits_sentiment": 50.0,
           "google_trend_accel": 50.0,
           "relative_volume": 50.0,
@@ -1840,167 +1819,14 @@
       },
       "YOU": {
         "ticker": "YOU",
-        "radar_score": 46.44,
+        "radar_score": 48.16,
         "stage": "early_accumulation",
-        "z_score": 0.07,
+        "z_score": 0.27,
         "active_signals": [
           "\u26aa No strong individual signal \u2014 composite score only"
         ],
         "components": {
-          "reddit_velocity": 18.88,
-          "stocktwits_sentiment": 50.0,
-          "google_trend_accel": 50.0,
-          "relative_volume": 50.0,
-          "options_flow": 50.0,
-          "insider_activity": 50.0
-        }
-      },
-      "AMD": {
-        "ticker": "AMD",
-        "radar_score": 46.2,
-        "stage": "early_accumulation",
-        "z_score": 0.04,
-        "active_signals": [
-          "\u26aa No strong individual signal \u2014 composite score only"
-        ],
-        "components": {
-          "reddit_velocity": 18.0,
-          "stocktwits_sentiment": 50.0,
-          "google_trend_accel": 50.0,
-          "relative_volume": 50.0,
-          "options_flow": 50.0,
-          "insider_activity": 50.0
-        }
-      },
-      "IT": {
-        "ticker": "IT",
-        "radar_score": 45.83,
-        "stage": "early_accumulation",
-        "z_score": 0.06,
-        "active_signals": [
-          "\u26aa No strong individual signal \u2014 composite score only"
-        ],
-        "components": {
-          "reddit_velocity": 16.64,
-          "stocktwits_sentiment": 50.0,
-          "google_trend_accel": 50.0,
-          "relative_volume": 50.0,
-          "options_flow": 50.0,
-          "insider_activity": 50.0
-        }
-      },
-      "AVGO": {
-        "ticker": "AVGO",
-        "radar_score": 43.64,
-        "stage": "early_accumulation",
-        "z_score": -0.33,
-        "active_signals": [
-          "\u26aa No strong individual signal \u2014 composite score only"
-        ],
-        "components": {
-          "reddit_velocity": 8.67,
-          "stocktwits_sentiment": 50.0,
-          "google_trend_accel": 50.0,
-          "relative_volume": 50.0,
-          "options_flow": 50.0,
-          "insider_activity": 50.0
-        }
-      },
-      "ES": {
-        "ticker": "ES",
-        "radar_score": 43.27,
-        "stage": "early_accumulation",
-        "z_score": -0.43,
-        "active_signals": [
-          "\u26aa No strong individual signal \u2014 composite score only"
-        ],
-        "components": {
-          "reddit_velocity": 7.36,
-          "stocktwits_sentiment": 50.0,
-          "google_trend_accel": 50.0,
-          "relative_volume": 50.0,
-          "options_flow": 50.0,
-          "insider_activity": 50.0
-        }
-      },
-      "ASTS": {
-        "ticker": "ASTS",
-        "radar_score": 42.48,
-        "stage": "early_accumulation",
-        "z_score": -0.31,
-        "active_signals": [
-          "\u26aa No strong individual signal \u2014 composite score only"
-        ],
-        "components": {
-          "reddit_velocity": 4.5,
-          "stocktwits_sentiment": 50.0,
-          "google_trend_accel": 50.0,
-          "relative_volume": 50.0,
-          "options_flow": 50.0,
-          "insider_activity": 50.0
-        }
-      },
-      "ALL": {
-        "ticker": "ALL",
-        "radar_score": 42.35,
-        "stage": "early_accumulation",
-        "z_score": -0.39,
-        "active_signals": [
-          "\u26aa No strong individual signal \u2014 composite score only"
-        ],
-        "components": {
-          "reddit_velocity": 4.0,
-          "stocktwits_sentiment": 50.0,
-          "google_trend_accel": 50.0,
-          "relative_volume": 50.0,
-          "options_flow": 50.0,
-          "insider_activity": 50.0
-        }
-      },
-      "LLY": {
-        "ticker": "LLY",
-        "radar_score": 42.35,
-        "stage": "early_accumulation",
-        "z_score": -2.56,
-        "active_signals": [
-          "\u26aa No strong individual signal \u2014 composite score only"
-        ],
-        "components": {
-          "reddit_velocity": 4.0,
-          "stocktwits_sentiment": 50.0,
-          "google_trend_accel": 50.0,
-          "relative_volume": 50.0,
-          "options_flow": 50.0,
-          "insider_activity": 50.0
-        }
-      },
-      "SCHD": {
-        "ticker": "SCHD",
-        "radar_score": 42.26,
-        "stage": "early_accumulation",
-        "z_score": -0.75,
-        "active_signals": [
-          "\u26aa No strong individual signal \u2014 composite score only"
-        ],
-        "components": {
-          "reddit_velocity": 3.67,
-          "stocktwits_sentiment": 50.0,
-          "google_trend_accel": 50.0,
-          "relative_volume": 50.0,
-          "options_flow": 50.0,
-          "insider_activity": 50.0
-        }
-      },
-      "IQ": {
-        "ticker": "IQ",
-        "radar_score": 41.28,
-        "stage": "early_accumulation",
-        "z_score": -0.47,
-        "active_signals": [
-          "\u26aa No strong individual signal \u2014 composite score only"
-        ],
-        "components": {
-          "reddit_velocity": 0.14,
+          "reddit_velocity": 25.12,
           "stocktwits_sentiment": 50.0,
           "google_trend_accel": 50.0,
           "relative_volume": 50.0,
@@ -2010,14 +1836,184 @@
       },
       "SOXL": {
         "ticker": "SOXL",
-        "radar_score": 40.51,
+        "radar_score": 47.88,
         "stage": "early_accumulation",
-        "z_score": -0.71,
+        "z_score": 0.24,
         "active_signals": [
           "\u26aa No strong individual signal \u2014 composite score only"
         ],
         "components": {
-          "reddit_velocity": -2.67,
+          "reddit_velocity": 24.12,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 50.0,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      "IT": {
+        "ticker": "IT",
+        "radar_score": 47.25,
+        "stage": "early_accumulation",
+        "z_score": 0.33,
+        "active_signals": [
+          "\u26aa No strong individual signal \u2014 composite score only"
+        ],
+        "components": {
+          "reddit_velocity": 21.79,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 50.0,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      "AVGO": {
+        "ticker": "AVGO",
+        "radar_score": 46.6,
+        "stage": "early_accumulation",
+        "z_score": -0.07,
+        "active_signals": [
+          "\u26aa No strong individual signal \u2014 composite score only"
+        ],
+        "components": {
+          "reddit_velocity": 19.43,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 50.0,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      "HR": {
+        "ticker": "HR",
+        "radar_score": 46.48,
+        "stage": "early_accumulation",
+        "z_score": -0.26,
+        "active_signals": [
+          "\u26aa No strong individual signal \u2014 composite score only"
+        ],
+        "components": {
+          "reddit_velocity": 19.0,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 50.0,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      "AMD": {
+        "ticker": "AMD",
+        "radar_score": 45.54,
+        "stage": "early_accumulation",
+        "z_score": -0.08,
+        "active_signals": [
+          "\u26aa No strong individual signal \u2014 composite score only"
+        ],
+        "components": {
+          "reddit_velocity": 15.59,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 50.0,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      "DTE": {
+        "ticker": "DTE",
+        "radar_score": 44.85,
+        "stage": "early_accumulation",
+        "z_score": 0.01,
+        "active_signals": [
+          "\u26aa No strong individual signal \u2014 composite score only"
+        ],
+        "components": {
+          "reddit_velocity": 13.06,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 50.0,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      "SCHD": {
+        "ticker": "SCHD",
+        "radar_score": 42.35,
+        "stage": "early_accumulation",
+        "z_score": -0.74,
+        "active_signals": [
+          "\u26aa No strong individual signal \u2014 composite score only"
+        ],
+        "components": {
+          "reddit_velocity": 4.0,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 50.0,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      "RDDT": {
+        "ticker": "RDDT",
+        "radar_score": 42.28,
+        "stage": "early_accumulation",
+        "z_score": -0.36,
+        "active_signals": [
+          "\u26aa No strong individual signal \u2014 composite score only"
+        ],
+        "components": {
+          "reddit_velocity": 3.75,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 50.0,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      "IQ": {
+        "ticker": "IQ",
+        "radar_score": 41.38,
+        "stage": "early_accumulation",
+        "z_score": -0.45,
+        "active_signals": [
+          "\u26aa No strong individual signal \u2014 composite score only"
+        ],
+        "components": {
+          "reddit_velocity": 0.5,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 50.0,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      "ES": {
+        "ticker": "ES",
+        "radar_score": 41.0,
+        "stage": "early_accumulation",
+        "z_score": -0.62,
+        "active_signals": [
+          "\u26aa No strong individual signal \u2014 composite score only"
+        ],
+        "components": {
+          "reddit_velocity": -0.91,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 50.0,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      "SSD": {
+        "ticker": "SSD",
+        "radar_score": 40.57,
+        "stage": "early_accumulation",
+        "z_score": -1.67,
+        "active_signals": [
+          "\u26aa No strong individual signal \u2014 composite score only"
+        ],
+        "components": {
+          "reddit_velocity": -2.5,
           "stocktwits_sentiment": 50.0,
           "google_trend_accel": 50.0,
           "relative_volume": 50.0,
@@ -2029,7 +2025,7 @@
         "ticker": "MSTR",
         "radar_score": 40.43,
         "stage": "early_accumulation",
-        "z_score": -0.71,
+        "z_score": -0.7,
         "active_signals": [
           "\u26aa No strong individual signal \u2014 composite score only"
         ],
@@ -2042,16 +2038,16 @@
           "insider_activity": 50.0
         }
       },
-      "DTE": {
-        "ticker": "DTE",
-        "radar_score": 39.1,
-        "stage": "quiet",
-        "z_score": -1.31,
+      "SO": {
+        "ticker": "SO",
+        "radar_score": 40.22,
+        "stage": "early_accumulation",
+        "z_score": -0.64,
         "active_signals": [
           "\u26aa No strong individual signal \u2014 composite score only"
         ],
         "components": {
-          "reddit_velocity": -7.81,
+          "reddit_velocity": -3.75,
           "stocktwits_sentiment": 50.0,
           "google_trend_accel": 50.0,
           "relative_volume": 50.0,
@@ -2061,14 +2057,14 @@
       },
       "NBIS": {
         "ticker": "NBIS",
-        "radar_score": 38.65,
+        "radar_score": 37.55,
         "stage": "quiet",
-        "z_score": -1.12,
+        "z_score": -1.28,
         "active_signals": [
           "\u26aa No strong individual signal \u2014 composite score only"
         ],
         "components": {
-          "reddit_velocity": -9.45,
+          "reddit_velocity": -13.45,
           "stocktwits_sentiment": 50.0,
           "google_trend_accel": 50.0,
           "relative_volume": 50.0,
@@ -2078,14 +2074,14 @@
       },
       "VOO": {
         "ticker": "VOO",
-        "radar_score": 37.4,
+        "radar_score": 37.49,
         "stage": "quiet",
-        "z_score": -1.27,
+        "z_score": -1.25,
         "active_signals": [
           "\u26aa No strong individual signal \u2014 composite score only"
         ],
         "components": {
-          "reddit_velocity": -14.0,
+          "reddit_velocity": -13.67,
           "stocktwits_sentiment": 50.0,
           "google_trend_accel": 50.0,
           "relative_volume": 50.0,
@@ -2095,14 +2091,48 @@
       },
       "HOOD": {
         "ticker": "HOOD",
-        "radar_score": 36.33,
+        "radar_score": 37.47,
         "stage": "quiet",
-        "z_score": -1.04,
+        "z_score": -0.95,
         "active_signals": [
           "\u26aa No strong individual signal \u2014 composite score only"
         ],
         "components": {
-          "reddit_velocity": -17.88,
+          "reddit_velocity": -13.75,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 50.0,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      "ALL": {
+        "ticker": "ALL",
+        "radar_score": 36.03,
+        "stage": "quiet",
+        "z_score": -1.1,
+        "active_signals": [
+          "\u26aa No strong individual signal \u2014 composite score only"
+        ],
+        "components": {
+          "reddit_velocity": -19.0,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 50.0,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      "LLY": {
+        "ticker": "LLY",
+        "radar_score": 36.03,
+        "stage": "quiet",
+        "z_score": -3.16,
+        "active_signals": [
+          "\u26aa No strong individual signal \u2014 composite score only"
+        ],
+        "components": {
+          "reddit_velocity": -19.0,
           "stocktwits_sentiment": 50.0,
           "google_trend_accel": 50.0,
           "relative_volume": 50.0,
@@ -2112,14 +2142,14 @@
       },
       "DC": {
         "ticker": "DC",
-        "radar_score": 35.48,
+        "radar_score": 33.28,
         "stage": "quiet",
-        "z_score": -0.9,
+        "z_score": -1.08,
         "active_signals": [
           "\u26aa No strong individual signal \u2014 composite score only"
         ],
         "components": {
-          "reddit_velocity": -21.0,
+          "reddit_velocity": -29.0,
           "stocktwits_sentiment": 50.0,
           "google_trend_accel": 50.0,
           "relative_volume": 50.0,
@@ -2127,16 +2157,33 @@
           "insider_activity": 50.0
         }
       },
-      "SO": {
-        "ticker": "SO",
-        "radar_score": 34.38,
+      "NOW": {
+        "ticker": "NOW",
+        "radar_score": 33.28,
         "stage": "quiet",
-        "z_score": -1.07,
+        "z_score": -1.34,
         "active_signals": [
           "\u26aa No strong individual signal \u2014 composite score only"
         ],
         "components": {
-          "reddit_velocity": -25.0,
+          "reddit_velocity": -29.0,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 50.0,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      "GME": {
+        "ticker": "GME",
+        "radar_score": 33.0,
+        "stage": "quiet",
+        "z_score": -1.26,
+        "active_signals": [
+          "\u26aa No strong individual signal \u2014 composite score only"
+        ],
+        "components": {
+          "reddit_velocity": -30.0,
           "stocktwits_sentiment": 50.0,
           "google_trend_accel": 50.0,
           "relative_volume": 50.0,
@@ -2146,14 +2193,14 @@
       },
       "ANY": {
         "ticker": "ANY",
-        "radar_score": 34.1,
+        "radar_score": 32.45,
         "stage": "quiet",
-        "z_score": -1.86,
+        "z_score": -1.97,
         "active_signals": [
           "\u26aa No strong individual signal \u2014 composite score only"
         ],
         "components": {
-          "reddit_velocity": -26.0,
+          "reddit_velocity": -32.0,
           "stocktwits_sentiment": 50.0,
           "google_trend_accel": 50.0,
           "relative_volume": 50.0,
@@ -2164,15 +2211,50 @@
     },
     "top": [
       {
-        "ticker": "AG",
-        "radar_score": 68.75,
+        "ticker": "BYND",
+        "radar_score": 77.0,
         "stage": "hype_expansion",
-        "z_score": 0.11,
+        "z_score": 0.95,
         "active_signals": [
-          "\ud83d\udce3 Reddit (rank 378\u21929, +3400% mentions)"
+          "\ud83d\udce3 Reddit (rank 317\u219241, +900% mentions)",
+          "\ud83d\udd0d Google Trends (+173% vs 30d baseline)"
         ],
         "components": {
           "reddit_velocity": 100,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 100,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      {
+        "ticker": "BE",
+        "radar_score": 68.85,
+        "stage": "hype_expansion",
+        "z_score": 1.85,
+        "active_signals": [
+          "\ud83d\udce3 Reddit (rank 388\u219271, +500% mentions)"
+        ],
+        "components": {
+          "reddit_velocity": 100,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 50.57,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      {
+        "ticker": "TS",
+        "radar_score": 68.75,
+        "stage": "hype_expansion",
+        "z_score": 0.4,
+        "active_signals": [
+          "\ud83d\udce3 Reddit (rank 297\u219297, +200% mentions)"
+        ],
+        "components": {
+          "reddit_velocity": 100.0,
           "stocktwits_sentiment": 50.0,
           "google_trend_accel": 50.0,
           "relative_volume": 50.0,
@@ -2184,9 +2266,9 @@
         "ticker": "LAES",
         "radar_score": 68.75,
         "stage": "hype_expansion",
-        "z_score": 1.21,
+        "z_score": 1.2,
         "active_signals": [
-          "\ud83d\udce3 Reddit (rank 100\u219228, +1200% mentions)"
+          "\ud83d\udce3 Reddit (rank 686\u219229, +1400% mentions)"
         ],
         "components": {
           "reddit_velocity": 100,
@@ -2198,12 +2280,12 @@
         }
       },
       {
-        "ticker": "UP",
+        "ticker": "GOOGL",
         "radar_score": 68.75,
         "stage": "hype_expansion",
-        "z_score": 1.26,
+        "z_score": 2.19,
         "active_signals": [
-          "\ud83d\udce3 Reddit (rank 582\u219237, +450% mentions)"
+          "\ud83d\udce3 Reddit (rank 73\u219219, +425% mentions)"
         ],
         "components": {
           "reddit_velocity": 100,
@@ -2215,80 +2297,12 @@
         }
       },
       {
-        "ticker": "ATS",
+        "ticker": "NET",
         "radar_score": 68.75,
         "stage": "hype_expansion",
-        "z_score": 1.22,
+        "z_score": 0.65,
         "active_signals": [
-          "\ud83d\udce3 Reddit (rank 666\u219248, +700% mentions)"
-        ],
-        "components": {
-          "reddit_velocity": 100,
-          "stocktwits_sentiment": 50.0,
-          "google_trend_accel": 50.0,
-          "relative_volume": 50.0,
-          "options_flow": 50.0,
-          "insider_activity": 50.0
-        }
-      },
-      {
-        "ticker": "NFLX",
-        "radar_score": 68.75,
-        "stage": "hype_expansion",
-        "z_score": 1.58,
-        "active_signals": [
-          "\ud83d\udce3 Reddit (rank 119\u219244, +700% mentions)"
-        ],
-        "components": {
-          "reddit_velocity": 100,
-          "stocktwits_sentiment": 50.0,
-          "google_trend_accel": 50.0,
-          "relative_volume": 50.0,
-          "options_flow": 50.0,
-          "insider_activity": 50.0
-        }
-      },
-      {
-        "ticker": "ATR",
-        "radar_score": 68.75,
-        "stage": "hype_expansion",
-        "z_score": 0.58,
-        "active_signals": [
-          "\ud83d\udce3 Reddit (rank 398\u219265, +400% mentions)"
-        ],
-        "components": {
-          "reddit_velocity": 100,
-          "stocktwits_sentiment": 50.0,
-          "google_trend_accel": 50.0,
-          "relative_volume": 50.0,
-          "options_flow": 50.0,
-          "insider_activity": 50.0
-        }
-      },
-      {
-        "ticker": "GLP",
-        "radar_score": 68.75,
-        "stage": "hype_expansion",
-        "z_score": 0.28,
-        "active_signals": [
-          "\ud83d\udce3 Reddit (rank 645\u219219, +1600% mentions)"
-        ],
-        "components": {
-          "reddit_velocity": 100,
-          "stocktwits_sentiment": 50.0,
-          "google_trend_accel": 50.0,
-          "relative_volume": 50.0,
-          "options_flow": 50.0,
-          "insider_activity": 50.0
-        }
-      },
-      {
-        "ticker": "PSA",
-        "radar_score": 68.75,
-        "stage": "hype_expansion",
-        "z_score": -0.35,
-        "active_signals": [
-          "\ud83d\udce3 Reddit (rank 184\u219272, +300% mentions)"
+          "\ud83d\udce3 Reddit (rank 379\u219270, +500% mentions)"
         ],
         "components": {
           "reddit_velocity": 100,
@@ -2305,41 +2319,7 @@
         "stage": "hype_expansion",
         "z_score": 0.67,
         "active_signals": [
-          "\ud83d\udce3 Reddit (rank 317\u219292, +200% mentions)"
-        ],
-        "components": {
-          "reddit_velocity": 100.0,
-          "stocktwits_sentiment": 50.0,
-          "google_trend_accel": 50.0,
-          "relative_volume": 50.0,
-          "options_flow": 50.0,
-          "insider_activity": 50.0
-        }
-      },
-      {
-        "ticker": "PST",
-        "radar_score": 68.75,
-        "stage": "hype_expansion",
-        "z_score": null,
-        "active_signals": [
-          "\ud83d\udce3 Reddit (rank 470\u219298, +200% mentions)"
-        ],
-        "components": {
-          "reddit_velocity": 100.0,
-          "stocktwits_sentiment": 50.0,
-          "google_trend_accel": 50.0,
-          "relative_volume": 50.0,
-          "options_flow": 50.0,
-          "insider_activity": 50.0
-        }
-      },
-      {
-        "ticker": "VSXY",
-        "radar_score": 68.75,
-        "stage": "hype_expansion",
-        "z_score": 1.96,
-        "active_signals": [
-          "\ud83d\udce3 Reddit (rank 722\u219288, +300% mentions)"
+          "\ud83d\udce3 Reddit (rank 310\u219284, +300% mentions)"
         ],
         "components": {
           "reddit_velocity": 100,
@@ -2351,12 +2331,12 @@
         }
       },
       {
-        "ticker": "NYT",
+        "ticker": "NFLX",
         "radar_score": 68.75,
         "stage": "hype_expansion",
-        "z_score": 1.34,
+        "z_score": 1.57,
         "active_signals": [
-          "\ud83d\udce3 Reddit (rank 85\u219213, +2400% mentions)"
+          "\ud83d\udce3 Reddit (rank 113\u219256, +600% mentions)"
         ],
         "components": {
           "reddit_velocity": 100,
@@ -2368,12 +2348,165 @@
         }
       },
       {
-        "ticker": "CME",
+        "ticker": "ATR",
         "radar_score": 68.75,
         "stage": "hype_expansion",
-        "z_score": 0.12,
+        "z_score": 0.58,
         "active_signals": [
-          "\ud83d\udce3 Reddit (rank 150\u219271, +300% mentions)"
+          "\ud83d\udce3 Reddit (rank 393\u219286, +300% mentions)"
+        ],
+        "components": {
+          "reddit_velocity": 100,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 50.0,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      {
+        "ticker": "WEN",
+        "radar_score": 68.75,
+        "stage": "hype_expansion",
+        "z_score": 0.77,
+        "active_signals": [
+          "\ud83d\udce3 Reddit (rank 228\u219282, +300% mentions)"
+        ],
+        "components": {
+          "reddit_velocity": 100,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 50.0,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      {
+        "ticker": "PSA",
+        "radar_score": 68.75,
+        "stage": "hype_expansion",
+        "z_score": -0.35,
+        "active_signals": [
+          "\ud83d\udce3 Reddit (rank 177\u219280, +300% mentions)"
+        ],
+        "components": {
+          "reddit_velocity": 100,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 50.0,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      {
+        "ticker": "TD",
+        "radar_score": 68.75,
+        "stage": "hype_expansion",
+        "z_score": -0.44,
+        "active_signals": [
+          "\ud83d\udce3 Reddit (rank 221\u219249, +700% mentions)"
+        ],
+        "components": {
+          "reddit_velocity": 100,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 50.0,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      {
+        "ticker": "UP",
+        "radar_score": 68.75,
+        "stage": "hype_expansion",
+        "z_score": 1.26,
+        "active_signals": [
+          "\ud83d\udce3 Reddit (rank 576\u219230, +600% mentions)"
+        ],
+        "components": {
+          "reddit_velocity": 100,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 50.0,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      {
+        "ticker": "SF",
+        "radar_score": 68.75,
+        "stage": "hype_expansion",
+        "z_score": 0.58,
+        "active_signals": [
+          "\ud83d\udce3 Reddit (rank 336\u219259, +250% mentions)"
+        ],
+        "components": {
+          "reddit_velocity": 100,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 50.0,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      {
+        "ticker": "ATS",
+        "radar_score": 68.75,
+        "stage": "hype_expansion",
+        "z_score": 1.11,
+        "active_signals": [
+          "\ud83d\udce3 Reddit (rank 661\u219255, +700% mentions)"
+        ],
+        "components": {
+          "reddit_velocity": 100,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 50.0,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      {
+        "ticker": "MRVL",
+        "radar_score": 68.75,
+        "stage": "hype_expansion",
+        "z_score": 1.16,
+        "active_signals": [
+          "\ud83d\udce3 Reddit (rank 256\u219296, +200% mentions)"
+        ],
+        "components": {
+          "reddit_velocity": 100.0,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 50.0,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      {
+        "ticker": "TQQQ",
+        "radar_score": 68.75,
+        "stage": "hype_expansion",
+        "z_score": 1.75,
+        "active_signals": [
+          "\ud83d\udce3 Reddit (rank 453\u219274, +500% mentions)"
+        ],
+        "components": {
+          "reddit_velocity": 100,
+          "stocktwits_sentiment": 50.0,
+          "google_trend_accel": 50.0,
+          "relative_volume": 50.0,
+          "options_flow": 50.0,
+          "insider_activity": 50.0
+        }
+      },
+      {
+        "ticker": "WH",
+        "radar_score": 68.75,
+        "stage": "hype_expansion",
+        "z_score": 1.0,
+        "active_signals": [
+          "\ud83d\udce3 Reddit (rank 224\u219278, +400% mentions)"
         ],
         "components": {
           "reddit_velocity": 100,
@@ -2390,7 +2523,7 @@
         "stage": "hype_expansion",
         "z_score": 0.95,
         "active_signals": [
-          "\ud83d\udce3 Reddit (rank 213\u219290, +200% mentions)"
+          "\ud83d\udce3 Reddit (rank 206\u219295, +200% mentions)"
         ],
         "components": {
           "reddit_velocity": 100.0,
@@ -2402,97 +2535,12 @@
         }
       },
       {
-        "ticker": "PBJ",
+        "ticker": "EU",
         "radar_score": 68.75,
         "stage": "hype_expansion",
-        "z_score": 0.93,
+        "z_score": 1.48,
         "active_signals": [
-          "\ud83d\udce3 Reddit (rank 500\u219299, +200% mentions)"
-        ],
-        "components": {
-          "reddit_velocity": 100.0,
-          "stocktwits_sentiment": 50.0,
-          "google_trend_accel": 50.0,
-          "relative_volume": 50.0,
-          "options_flow": 50.0,
-          "insider_activity": 50.0
-        }
-      },
-      {
-        "ticker": "RKLB",
-        "radar_score": 68.75,
-        "stage": "hype_expansion",
-        "z_score": 1.1,
-        "active_signals": [
-          "\ud83d\udce3 Reddit (rank 600\u219283, +300% mentions)"
-        ],
-        "components": {
-          "reddit_velocity": 100,
-          "stocktwits_sentiment": 50.0,
-          "google_trend_accel": 50.0,
-          "relative_volume": 50.0,
-          "options_flow": 50.0,
-          "insider_activity": 50.0
-        }
-      },
-      {
-        "ticker": "TD",
-        "radar_score": 68.75,
-        "stage": "hype_expansion",
-        "z_score": -0.45,
-        "active_signals": [
-          "\ud83d\udce3 Reddit (rank 228\u219253, +600% mentions)"
-        ],
-        "components": {
-          "reddit_velocity": 100,
-          "stocktwits_sentiment": 50.0,
-          "google_trend_accel": 50.0,
-          "relative_volume": 50.0,
-          "options_flow": 50.0,
-          "insider_activity": 50.0
-        }
-      },
-      {
-        "ticker": "BE",
-        "radar_score": 68.75,
-        "stage": "hype_expansion",
-        "z_score": 1.85,
-        "active_signals": [
-          "\ud83d\udce3 Reddit (rank 393\u219279, +300% mentions)"
-        ],
-        "components": {
-          "reddit_velocity": 100,
-          "stocktwits_sentiment": 50.0,
-          "google_trend_accel": 50.0,
-          "relative_volume": 50.0,
-          "options_flow": 50.0,
-          "insider_activity": 50.0
-        }
-      },
-      {
-        "ticker": "PLTR",
-        "radar_score": 68.75,
-        "stage": "hype_expansion",
-        "z_score": 1.29,
-        "active_signals": [
-          "\ud83d\udce3 Reddit (rank 403\u219295, +200% mentions)"
-        ],
-        "components": {
-          "reddit_velocity": 100.0,
-          "stocktwits_sentiment": 50.0,
-          "google_trend_accel": 50.0,
-          "relative_volume": 50.0,
-          "options_flow": 50.0,
-          "insider_activity": 50.0
-        }
-      },
-      {
-        "ticker": "IP",
-        "radar_score": 68.75,
-        "stage": "hype_expansion",
-        "z_score": 1.65,
-        "active_signals": [
-          "\ud83d\udce3 Reddit (rank 173\u219256, +500% mentions)"
+          "\ud83d\udce3 Reddit (rank 655\u219245, +800% mentions)"
         ],
         "components": {
           "reddit_velocity": 100,
@@ -2506,66 +2554,66 @@
     ]
   },
   "live_prices": {
-    "EWY": 143.55,
-    "GTLB": 56.28,
-    "EPI": 45.45,
-    "OR": 36.74,
-    "REGN": 1029.81,
-    "DELL": 328.54,
-    "LRCX": 184.078,
-    "ASIC": 26.71,
-    "PLTR": 177.78,
-    "AAPL": 350.755,
+    "DELL": 332.26,
+    "OR": 36.33,
+    "GTLB": 54.3,
+    "INTU": 278.115,
+    "ARR": 11.52,
+    "KO": 96.225,
+    "LLY": 1420.443,
+    "ASML": 1326.17,
+    "EPI": 45.42,
+    "NYT": 72.86,
+    "WDC": 296.755,
+    "XLF": 56.44,
+    "ADBE": 218.65,
+    "USO": 138.063,
+    "INOD": 30.093,
+    "ASIC": 26.46,
+    "RDDT": 100.12,
+    "EWY": 144.0,
+    "AMC": 3.26,
+    "ORCL": 93.83,
+    "GDX": 81.42,
+    "NVDA": 131.99,
+    "FCF": 19.445,
+    "LRCX": 186.96,
     "CLOV": 4.02,
-    "FOR": 22.18,
-    "MCD": 288.515,
-    "CPA": 148.075,
-    "XLK": 157.12,
-    "UBER": 65.015,
-    "META": 647.965,
-    "ORCL": 94.25,
-    "AVGO": 305.95,
-    "INOD": 30.27,
-    "LLY": 1421.19,
-    "FCF": 19.46,
-    "XLF": 56.69,
-    "AMAT": 305.9,
-    "GDX": 82.93,
-    "WDC": 294.725,
-    "NU": 12.185,
-    "GL": 154.61,
-    "TXN": 273.58,
-    "ADI": 337.96,
-    "KO": 96.6,
-    "MSFT": 456.27,
-    "CRDO": 95.505,
-    "QQQ": 644.85,
-    "XLE": 63.51,
-    "EWZ": 31.61,
-    "IBM": 276.76,
-    "UI": 745.195,
-    "EVER": 29.555,
-    "GRND": 15.455,
-    "TSM": 339.03,
-    "NYT": 74.075,
-    "USO": 139.03,
-    "JPM": 316.09,
-    "AMC": 3.29,
-    "ARR": 11.665,
-    "CART": 56.605,
-    "XLV": 186.0,
-    "RDDT": 100.5,
-    "NFLX": 58.68,
-    "GRPN": 11.08,
-    "OUT": 32.735,
-    "WDAY": 176.98,
-    "NVDA": 129.06,
-    "INTU": 285.28,
-    "DUOL": 165.09,
-    "ADBE": 225.93,
-    "CRM": 185.73,
-    "STX": 500.93,
-    "ASML": 1317.44
+    "MCD": 286.71,
+    "TXN": 273.63,
+    "AAPL": 347.38,
+    "UBER": 64.36,
+    "PLTR": 176.17,
+    "XLE": 62.875,
+    "ADI": 338.79,
+    "DUOL": 164.16,
+    "META": 651.645,
+    "GRPN": 10.87,
+    "AVGO": 308.13,
+    "MSFT": 452.9,
+    "STX": 507.685,
+    "AMAT": 306.97,
+    "CPA": 147.83,
+    "JPM": 316.045,
+    "OUT": 32.66,
+    "NU": 12.135,
+    "XLV": 185.02,
+    "QQQ": 643.87,
+    "EWZ": 31.49,
+    "IBM": 269.863,
+    "GL": 154.952,
+    "NFLX": 58.65,
+    "EVER": 29.35,
+    "FOR": 21.855,
+    "WDAY": 173.285,
+    "REGN": 1029.9,
+    "UI": 741.42,
+    "CRM": 181.13,
+    "GRND": 15.25,
+    "TSM": 342.885,
+    "XLK": 156.815,
+    "CART": 56.32,
+    "CRDO": 95.315
   },
   "scheduler": {
     "2026-12-01": {
@@ -2595,9 +2643,9 @@
   "ibkr_online": true,
   "balance": {
     "starting": 10000.0,
-    "net_liq": 13298.44,
+    "net_liq": 13368.12,
     "cash": 2416.01,
-    "positions_value": 10852.35,
+    "positions_value": 10922.03,
     "ibkr_live": true,
     "ibkr_positions": [
       {
